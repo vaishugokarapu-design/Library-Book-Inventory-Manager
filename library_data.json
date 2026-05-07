@@ -1,0 +1,16 @@
+{
+    "101": {
+        "book_id": "101",
+        "title": "python basics",
+        "author": "james",
+        "quantity": 5,
+        "issued": 0
+    },
+    "102": {
+        "book_id": "102",
+        "title": "java basics",
+        "author": "jack",
+        "quantity": 5,
+        "issued": 1
+    }
+}
